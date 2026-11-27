@@ -1,0 +1,3 @@
+2 Spec validations errors:
+	- Target "InstantTranslate" has a missing source directory "/Users/runner/work/Instant_Translate/Instant_Translate/DesignTokens"
+	- Target "InstantTranslate_Test" has a missing source directory "/Users/runner/work/Instant_Translate/Instant_Translate/DesignTokens"
